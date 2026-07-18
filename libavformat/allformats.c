@@ -585,6 +585,7 @@ extern const FFOutputFormat ff_chromaprint_muxer;
 extern const FFInputFormat  ff_dvdvideo_demuxer;
 extern const FFInputFormat  ff_libgme_demuxer;
 extern const FFInputFormat  ff_libmodplug_demuxer;
+extern const FFInputFormat  ff_libadplug_demuxer;
 extern const FFInputFormat  ff_libopenmpt_demuxer;
 extern const FFInputFormat  ff_vapoursynth_demuxer;
 
